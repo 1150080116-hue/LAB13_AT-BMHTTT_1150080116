@@ -1,0 +1,6 @@
+**/target/
+**/data_lab4/
+**/lib/
+**/nbproject/private/
+*.class
+*.log
